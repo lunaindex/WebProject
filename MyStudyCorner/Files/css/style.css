@@ -54,9 +54,10 @@ body{
 }
 .content-container{
 flex-direction:column;
-align-item:center;
-  
+
 }
+  
+
 .contact-info,.contact-form{
     width:100%;}
 
