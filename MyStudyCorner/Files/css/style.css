@@ -61,6 +61,13 @@ flex-direction:column;
 .contact-info,.contact-form
 {
     width:100%;}
+.contact-info,.contact-form{
+    
+    width:45%;
+    padding:25px;
+    background-color:#f1cebb;
+    border-radius:15px;
+}
 
     .content>.box
     {
